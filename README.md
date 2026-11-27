@@ -26,6 +26,6 @@ Source snapshot for the PS4-targeted recompilation of **Nina Agent Chronicles**:
 
 ### Scope
 
-Public source snapshot. Binary inputs, generated lift output, `.REZ` game archives, and third-party dependencies stay local and are not part of this snapshot. Notes live in `docs/HANDOFF.md`.
+Public version uncomplete.
 
 <div align="center"><sub>SOURCE ONLY · PS4 TARGET · IN PROGRESS</sub></div>
