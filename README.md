@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/ps4-icon.png" alt="Nina PS4 port icon" width="148"></p>
+
 <p align="center"><img src="assets/img3.png" alt="Nina port image"></p>
 <p align="center"><img src="assets/img2.png" alt="Nina port image"></p>
 <p align="center"><img src="assets/img1.png" alt="Nina port image"></p>
